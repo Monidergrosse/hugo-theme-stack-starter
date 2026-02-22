@@ -1,0 +1,18 @@
+{{- $since := site.Params.footer.since -}}
+{{- $year := now.Format "2006" -}}
+<footer class="site-footer">
+    <section class="copyright">
+        &copy; {{ if $since }}{{ $since }} - {{ end }}{{ $year }} {{ site.Title }}
+    </section>
+
+    <section class="powerby">
+        Erstellt mit <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener">Stack</a></b> gestaltet von <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+
+    <section class="footer-links" aria-label="Rechtliches">
+        <a href="{{ "impressum/" | relURL }}">Impressum</a>
+        &nbsp;·&nbsp;
+        <a href="{{ "datenschutz/" | relURL }}">Datenschutz</a>
+    </section>
+</footer>

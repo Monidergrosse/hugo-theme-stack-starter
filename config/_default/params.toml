@@ -11,14 +11,14 @@ SortBy              = "default"
 
 [footer]
     since      = 2020
-    customText = ""
+    customText = "<a href=\"/impressum/\">Impressum</a> · <a href=\"/datenschutz/\">Datenschutz</a>"
 
 [dateFormat]
     published   = ":date_full"
     lastUpdated = ":date_full"
 
 [sidebar]
-    emoji    = "🍥"
+    emoji    = "🚀"
     subtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
     avatar   = "img/avatar.png"
 
@@ -47,11 +47,3 @@ SortBy              = "default"
 [colorScheme]
     toggle  = true
     default = "auto"
-
-## Comments
-[comments]
-    enabled  = true
-    provider = "disqus"
-
-    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
-    # Copy the configurations you need from there and paste it here.

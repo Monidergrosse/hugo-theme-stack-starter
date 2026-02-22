@@ -1,20 +1,49 @@
 ---
 title: Hello World
-description: Welcome to Hugo Theme Stack
+description: Mein Start in die Welt von IT, Code und Technik
 slug: hello-world
 date: 2022-03-06 00:00:00+0000
 image: cover.jpg
 categories:
-    - Example Category
+    - Allgemein
 tags:
-    - Example Tag
-weight: 1       # You can add weight to some posts to override the default sorting (date descending)
+    - IT
+    - Blog
+    - Hello World
+weight: 1
 ---
 
-Welcome to Hugo theme Stack. This is your first post. Edit or delete it, then start writing!
+## Hello World 👋
 
-For more information about this theme, check the documentation: https://stack.jimmycai.com/
+Willkommen auf meinem IT-Blog!
 
-Want a site like this? Check out [hugo-theme-stack-stater](https://github.com/CaiJimmy/hugo-theme-stack-starter)
+Dieser Beitrag ist der klassische **„Hello World“-Moment** – der erste Schritt eines neuen Projekts. Genau wie beim Programmieren beginnt auch dieser Blog mit einer einfachen Ausgabe, aber dahinter steckt mehr: Neugier, Lernlust und jede Menge Technik.
 
-> Photo by [Pawel Czerwinski](https://unsplash.com/@pawel_czerwinski) on [Unsplash](https://unsplash.com/)
+## Worum geht es hier?
+
+In diesem Blog möchte ich über Themen aus der **IT-Welt** schreiben, zum Beispiel:
+
+- 💻 Programmierung & Softwareentwicklung  
+- 🛠️ Tools, Frameworks und Best Practices  
+- ☁️ Server, Cloud & DevOps  
+- 🧠 Learnings aus Projekten und dem Alltag in der IT  
+
+Der Fokus liegt darauf, Dinge **verständlich**, **praxisnah** und **ehrlich** zu erklären – ohne unnötigen Buzzword-Overload.
+
+## Warum ein Blog?
+
+Weil Schreiben hilft, Gedanken zu ordnen.  
+Weil geteiltes Wissen wächst.  
+Und weil man selbst beim Erklären am meisten lernt.
+
+Vielleicht hilft ein Artikel hier jemandem weiter – oder mir selbst in ein paar Monaten. 😉
+
+## Was kommt als Nächstes?
+
+Die nächsten Beiträge werden sich mit konkreten Themen beschäftigen, zum Beispiel:
+- ein kleines Coding-Projekt
+- ein Tutorial
+- oder ein Erfahrungsbericht aus der Praxis
+
+Bleib gern dran 🚀  
+Und jetzt: **Let’s build.**
